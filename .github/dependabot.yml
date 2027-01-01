@@ -1,0 +1,16 @@
+version: 2
+updates:
+  - package-ecosystem: "gradle"
+    directories:
+      - "/GITHackathon"
+      - "/GITHackathon/app"
+      - "/GITHackathon2"
+      - "/GITHackathon2/app"
+      - "/Vendor"
+      - "/Vendor/app"
+    schedule:
+      interval: "weekly"
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
